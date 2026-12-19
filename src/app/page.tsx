@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Navbar } from "@/components/sections/Navbar";
 import { Hero } from "@/components/sections/Hero";
 import { TopicsGrid } from "@/components/sections/TopicsGrid";
@@ -42,6 +43,10 @@ const homeFAQs = [
       "Yes, in almost every application. Occupied spaces require a thermal barrier (commonly 1/2-inch gypsum); unoccupied attics and crawlspaces require a lighter-weight ignition barrier appropriate to the specific product's code approval.",
   },
 ];
+
+export const metadata: Metadata = {
+  alternates: { canonical: "https://sprayfoamscience.com" },
+};
 
 export default function HomePage() {
   return (
