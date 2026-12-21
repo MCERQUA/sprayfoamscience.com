@@ -3,7 +3,6 @@ export const site = {
   tagline: "The Building Science Behind Spray Foam Insulation",
   domain: "sprayfoamscience.com",
   url: "https://www.sprayfoamscience.com",
-  email: "josh@contractorschoiceagency.com",
   address: {
     street: "12220 E Riggs Rd",
     city: "Chandler",

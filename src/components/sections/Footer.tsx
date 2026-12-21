@@ -1,4 +1,4 @@
-import { Mail, MapPin } from "lucide-react";
+import { MapPin } from "lucide-react";
 import Link from "next/link";
 import { site, topics } from "@/lib/site";
 
@@ -29,10 +29,6 @@ export function Footer() {
               and code compliance, explained accurately. Backed by Contractors Choice Agency.
             </p>
             <div className="mt-6 space-y-3">
-              <a href={`mailto:${site.email}`} className="flex items-center gap-2 text-sm text-ink-foreground/80 hover:text-white transition-colors">
-                <Mail className="w-4 h-4 text-accent" />
-                {site.email}
-              </a>
               <p className="flex items-start gap-2 text-sm text-ink-foreground/80">
                 <MapPin className="w-4 h-4 text-accent mt-0.5 shrink-0" />
                 {site.addressFull}
